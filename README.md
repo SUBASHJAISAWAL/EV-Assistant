@@ -211,3 +211,17 @@ If you use this codebase or methodology in your research, please cite the underl
    ```
 2. **Diagnostic Standards:** SAE International Standard J1979 / ISO 15031-6 (On-Board Diagnostic Trouble Codes for Electric & Hybrid Powertrains).
 3. **OEM Technical Documentation:** Tata Passenger Electric Mobility Ltd., *Tata Nexon.ev Owner's Manual* (used locally for offline RAG evaluation).
+
+
+---
+
+## 🎥 Project Demonstration
+
+Click the thumbnail below to watch our project presentation.
+
+[![EV Battery Maintenance – Project Presentation](https://img.youtube.com/vi/_ziGOJfLxFY/maxresdefault.jpg)](https://youtu.be/_ziGOJfLxFY)
+
+**▶️ Watch Project Presentation:**  
+https://youtu.be/_ziGOJfLxFY
+
+---
